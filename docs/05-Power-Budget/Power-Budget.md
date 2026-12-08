@@ -13,7 +13,12 @@ The purpose of the power budget was to make sure all of the components in the sy
 
 ## Conclusions
 
-> The power budget shows that the system only requires about 214 mA, including a 25% safety margin, which is well below the 1 A limit of the LM7805 regulator and 9 V power supply. This means the selected power components can safely and reliably power the entire system.
+The power budget shows that the system only requires about 214 mA, including a 25% safety margin, which is well below the 1 A limit of the LM7805 regulator and 9 V power supply. This means the selected power components can safely and reliably power the entire system.
+
+
+## Explanation 
+
+I used the power budget to estimate how much current the alarm subsystem would need by adding the current draw of each component. After adding a 25% safety margin, the total current required was about 214 mA. This showed that the LM7805 regulator and 9 V power supply can easily provide enough power for the circuit, so the design should operate reliably without overloading the power source.
 
 ## Resouces
 
