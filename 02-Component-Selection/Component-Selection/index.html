@@ -90,7 +90,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#examples" class="md-skip">
+        <a href="#components" class="md-skip">
           Skip to content
         </a>
       
@@ -568,9 +568,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#examples" class="md-nav__link">
+  <a href="#components" class="md-nav__link">
     <span class="md-ellipsis">
-      Examples
+      Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dac-module" class="md-nav__link">
+    <span class="md-ellipsis">
+      DAC Module
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#audio-amplifier-module" class="md-nav__link">
+    <span class="md-ellipsis">
+      Audio Amplifier Module
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#speaker-module" class="md-nav__link">
+    <span class="md-ellipsis">
+      Speaker Module
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#voltage-regulator-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      Voltage Regulator Model
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-component-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Component List
     </span>
   </a>
   
@@ -859,9 +904,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#examples" class="md-nav__link">
+  <a href="#components" class="md-nav__link">
     <span class="md-ellipsis">
-      Examples
+      Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dac-module" class="md-nav__link">
+    <span class="md-ellipsis">
+      DAC Module
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#audio-amplifier-module" class="md-nav__link">
+    <span class="md-ellipsis">
+      Audio Amplifier Module
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#speaker-module" class="md-nav__link">
+    <span class="md-ellipsis">
+      Speaker Module
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#voltage-regulator-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      Voltage Regulator Model
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-component-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Component List
     </span>
   </a>
   
@@ -892,9 +982,8 @@
 
   <h1>Component Selection Example</h1>
 
-<h2 id="examples">Examples</h2>
-<p><em>Table 1:</em></p>
-<p><strong>DAC Module</strong></p>
+<h2 id="components">Components</h2>
+<h2 id="dac-module">DAC Module</h2>
 <table>
 <thead>
 <tr>
@@ -919,7 +1008,7 @@
 <p><strong>Choice:</strong> Option 1: MCP4921-E/P DAC</p>
 <p><strong>Rationale:</strong> The MCP4921 was chosen because it provides 12-bit resolution. This allows the microcontroller to generate smoother and more accurate analog waveforms for the alarm/ speaker. It also uses SPI communication, which is supported by the PIC18F57Q43, which will make it easy to integrate into the system while keeping fast data transfer. The through-hole PDIP package also simplifies PCB assembly and soldering, since I would I am not the greatest at soldering. </p>
 <p><em>Table 2:</em></p>
-<p><strong>Audio Amplifier Module</strong></p>
+<h2 id="audio-amplifier-module">Audio Amplifier Module</h2>
 <table>
 <thead>
 <tr>
@@ -944,7 +1033,7 @@
 <p><strong>Choice:</strong> Option 1: LM386N-3 audio amplifier </p>
 <p><strong>Rationale:</strong> The LM386 was chosen because it is designed for audio amplification and can directly drive an 8 Ω speaker from a 5 V supply which is very helpful since I will not need to introduce another power supply. This makes it a practical choice for increasing the output power of the DAC signal so that the alarm can be heard clearly. Lastly, the DIP package is easy to solder (I am not good at soldering) and is very commonly used in audio projects so I will be able to access resources on the part if I am having any trouble with this part during construction.  </p>
 <p><em>Table 3:</em></p>
-<p><strong>Speaker Module</strong></p>
+<h2 id="speaker-module">Speaker Module</h2>
 <table>
 <thead>
 <tr>
@@ -969,7 +1058,7 @@
 <p><strong>Choice:</strong> Option 2: CMS-23558N-L152 speaker</p>
 <p><strong>Rationale:</strong> The CMS-23558N-L152 was chosen because it can produce a louder and clearer alarm signal. As well as, support a much wider frequency range than the other speaker. The 8 Ω impedance is compatible with the LM386 amplifier, and the larger speaker size allows for improved sound quality but will result in a larger footprint, but I believe that it is a challenge I am willing to take for the better performance. The increased cost is also a con, but I believe that the pros of the speaker outweigh that con. 
 <em>Table 3:</em></p>
-<p><strong>Voltage Regulator Model</strong></p>
+<h2 id="voltage-regulator-model">Voltage Regulator Model</h2>
 <table>
 <thead>
 <tr>
@@ -980,17 +1069,19 @@
 </thead>
 <tbody>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Screenshot%202026-10-30%20125748.png" data-desc-position="bottom"><img alt="" src="../Screenshot%202026-10-30%20125748.png"></a><br>Option 1.<br> L7805CV Voltage Regulator<br>$1.14/each<br><a href="https://www.digikey.com/en/products/detail/stmicroelectronics/L7805CV/585964">link to product</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Screenshot%202026-10-30%20125748.png" data-desc-position="bottom"><img alt="" src="../Screenshot%202026-10-30%20125748.png"></a><br> Option 1. <br>L7805CV Voltage Regulator <br> $1.14 each <br><a href="https://www.digikey.com/en/products/detail/stmicroelectronics/L7805CV/585964">link to product</a></td>
 <td>- Produces a stable 5V output<br>- TO-220 package allows for easy mounting and soldering<br>- Used in class so familiar with how it works and will be able to get help from teaching team if having problems</td>
 <td>- Requires 7V minimum voltage so if barrel jack is not working properly it will not work<br>- Linear voltage regulator so excess voltage turns into heat which could damage product</td>
 </tr>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Screenshot%202026-10-30%20125756.png" data-desc-position="bottom"><img alt="" src="../Screenshot%202026-10-30%20125756.png"></a><br> Option 2. <br>\LM7805CT Volatge Regulator <br> $1.74/each <br> <a href="https://www.digikey.com/en/products/detail/rochester-electronics-llc/LM7805CT/12600247">Link to product</a></td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Screenshot%202026-10-30%20125756.png" data-desc-position="bottom"><img alt="" src="../Screenshot%202026-10-30%20125756.png"></a><br> Option 2. <br>LM7805CT Volatge Regulator <br> $1.74 each <br> <a href="https://www.digikey.com/en/products/detail/rochester-electronics-llc/LM7805CT/12600247">Link to product</a></td>
 <td>- Common industry standard regulator<br>- Well documented and reliable</td>
 <td>- Will require a flat $14.00 shipping fee for the product <br>- Low maximum output current of roughly 1A<br>/ - minimum 10-day shipping</td>
 </tr>
 </tbody>
 </table>
+<h2 id="final-component-list">Final Component List</h2>
+<p>|  <strong>Component</strong>                                                                                                                                                                            | <strong>Rationale</strong>                             |                                                                                             | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|                                                                                              | <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../MFG_150~C04-018~P%2CPA~8_sml%28200x200%29.webp" data-desc-position="bottom"><img alt="" src="../MFG_150~C04-018~P%2CPA~8_sml%28200x200%29.webp"></a><br> MCP4921-E/P<br><a href="https://www.digikey.com/en/products/detail/microchip-technology/MCP4921-E-P/716280">link to product </a>      | The MCP4921 DAC was chosen for its 12-bit resolution, which produces smoother audio signals for the alarm system. Its SPI interface is compatible with the PIC18F57Q43, and the through-hole package made assembly easier. |  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../LM386N-3.webp" data-desc-position="bottom"><img alt="" src="../LM386N-3.webp"></a><br>LM386N-3/NOPB audio amplifier<br><a href="https://www.digikey.com/en/products/detail/texas-instruments/LM386N-3-NOPB/148191">link to product</a>   | The LM386N-3 was selected because it can amplify low-level audio signals sufficiently to drive a speaker. It requires few external components, keeping the circuit simple and cost-effective.  |  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../CMS-23558N-L152.jpg" data-desc-position="bottom"><img alt="" src="../CMS-23558N-L152.jpg"></a><br>\CMS-23558N-L152 speaker <br> <a href="https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/CMS-23558N-L152/6137736">Link to product</a>   | The speaker converts the amplified electrical signal into an audible alarm. It was selected because it is compact, easy to integrate, and provides sufficient sound output for the project. |  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Screenshot%202026-10-30%20125748.png" data-desc-position="bottom"><img alt="" src="../Screenshot%202026-10-30%20125748.png"></a><br>L7805CV Voltage Regulator <br><a href="https://www.digikey.com/en/products/detail/stmicroelectronics/L7805CV/585964">link to product</a>   | The L7805CV was chosen to provide a regulated 5 V supply to the circuit. Its simple design and reliable voltage regulation helped ensure stable operation of all components in the subsystem.  |  </p>
 
 
 
