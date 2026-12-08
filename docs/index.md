@@ -10,7 +10,7 @@ tags:
 <center>
 <font size= "6"> Jaxon Boyce-Gaudreau Datasheet</font><br>
 as part of<br>
-<font size= "8"> Project Name</font><br>
+<font size= "8"> Heart Rate Monitor</font><br>
 for<br>
 <font size= "5"> Team 204 </font><br>
 
@@ -19,7 +19,7 @@ for<br>
 
 ## Introduction
 
-* The purpose of this data sheet is to provide all the major and important details about the Heart rate Monitor Project 
+* The purpose of this data sheet is to provide all the major and important details about the Heart Rate Monitor Project 
 
 ### Project Summary
 
@@ -28,7 +28,7 @@ for<br>
 
 ### My Contribution
 
-* Creating the circuit for the Speaker and alarm portion of our heart rate monitor 
+* Designed the schematic and PCB layout for the speaker and alarm circuit of our heart rate monitor and assembled a functional prototype for testing and validation
 
 To review the details listed of the material used to construct the subsection, you can review it in the ["BOM"](https://embedded-systems-design.github.io/EGR304DataSheetTemplate/03-BOM/BOM/) section of the datasheet.
 
