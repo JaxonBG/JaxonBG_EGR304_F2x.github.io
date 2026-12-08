@@ -90,7 +90,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#overview" class="md-skip">
+        <a href="#overview-of-functionality" class="md-skip">
           Skip to content
         </a>
       
@@ -522,9 +522,18 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#overview" class="md-nav__link">
+  <a href="#overview-of-functionality" class="md-nav__link">
     <span class="md-ellipsis">
-      Overview
+      Overview of Functionality
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#explanation-of-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Explanation of Components
     </span>
   </a>
   
@@ -859,9 +868,18 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
-  <a href="#overview" class="md-nav__link">
+  <a href="#overview-of-functionality" class="md-nav__link">
     <span class="md-ellipsis">
-      Overview
+      Overview of Functionality
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#explanation-of-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Explanation of Components
     </span>
   </a>
   
@@ -892,16 +910,23 @@
 
   <h1>Individal Block Diagram</h1>
 
-<h2 id="overview">Overview</h2>
-<p>This needs to be updated with a brief purpose for having the block diagram.
-Things to mention are:
-* power levels
-* sensor
-* Actuator
-* team connections
-* Power source</p>
+<h2 id="overview-of-functionality">Overview of Functionality</h2>
+<p>The alarm subsystem provides both visual and audible alerts for the heart rate monitor. When an alarm condition is detected, the microcontroller activates the red LED and generates an alarm tone through the DAC, amplifier, and speaker, helping ensure that the user is quickly notified of potential issues.</p>
 <p>Indiviudal Block Diagram</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Screenshot%202026-10-28%20121654.png" data-desc-position="bottom"><img alt="Example Block diagram" src="../Screenshot%202026-10-28%20121654.png"></a></p>
+<h2 id="explanation-of-components">Explanation of Components</h2>
+<p>5 V Voltage Regulator
+Provides a stable 5 V power supply to the circuit, ensuring all components operate reliably.</p>
+<p>PIC18F57Q43 Microcontroller
+Acts as the main controller of the alarm subsystem. It receives signals from the heart rate monitor, controls the LEDs, reads the button input, and sends data to the DAC to generate the alarm tone.</p>
+<p>Button and LEDs
+The push button allows user interaction and system testing. The green LED is used for debugging and status indication, while the red LED provides a visual warning when an alarm condition is active.</p>
+<p>Digital Connector
+Allows communication between the alarm module and the rest of the heart rate monitor system.</p>
+<p>DAC (MCP48-1-E) and LM386N-3 Amplifier
+The DAC converts the microcontroller's digital signal into an analog audio signal, and the amplifier increases the signal strength so it can drive the speaker.</p>
+<p>Speaker
+Produces an audible alarm that alerts the user when an abnormal heart rate condition is detected.</p>
 
 
 
